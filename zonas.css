@@ -1,0 +1,156 @@
+/* Lotes Quinta Maria Betania — páginas por zona (SEO). Misma línea visual que lotesquinta.com */
+:root{
+  --forest:#19372c;--dark:#172f25;--deep:#10241b;--ivory:#fbf8f0;--sand:#f1ebdc;
+  --gold:#ead2a0;--gold-ink:#8a6326;--border:#d7cdb4;--muted:#574c3d;--ink:#22201b;
+  --radius:.8rem;--tabbar:64px;--w:72rem;--gut:clamp(1.15rem,5vw,3.5rem);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Lexend",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--ivory);color:var(--ink);line-height:1.65;overflow-x:clip;max-width:100%}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 var(--gut)}
+
+/* ---------- Cabecera ---------- */
+.top{position:sticky;top:0;z-index:50;background:rgba(23,47,37,.97);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(234,210,160,.22)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--ivory);min-width:0}
+.brand img{width:52px;height:52px;object-fit:contain;flex-shrink:0}
+.brand b{display:block;font-weight:600;font-size:.95rem;letter-spacing:.04em;color:var(--gold);line-height:1.2}
+.brand small{display:block;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(251,248,240,.6)}
+.menu{display:flex;gap:1.6rem;list-style:none}
+.menu a{text-decoration:none;color:rgba(251,248,240,.82);font-size:.84rem;font-weight:500}
+.menu a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.85rem 1.4rem;border-radius:.55rem;font-weight:600;font-size:.9rem;text-decoration:none;transition:transform .2s,box-shadow .2s;border:0;cursor:pointer;white-space:nowrap}
+.btn-gold{background:linear-gradient(135deg,#ead2a0,#c99f55);color:var(--dark);box-shadow:0 4px 18px rgba(201,159,85,.35)}
+.btn-gold:hover{transform:translateY(-1px);box-shadow:0 6px 24px rgba(201,159,85,.5)}
+.btn-line{border:1px solid rgba(251,248,240,.45);color:var(--ivory)}
+.btn-line:hover{background:rgba(251,248,240,.08)}
+.btn-sm{padding:.6rem 1rem;font-size:.8rem}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+
+/* ---------- Portada ---------- */
+.hero{background:radial-gradient(120% 90% at 85% 10%,#24493a 0%,var(--forest) 45%,var(--deep) 100%);color:var(--ivory);padding:clamp(1.6rem,4vw,3.5rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.crumbs{font-size:.76rem;color:rgba(251,248,240,.6);margin-bottom:1.4rem}
+.crumbs a{color:rgba(251,248,240,.75);text-decoration:none}
+.crumbs a:hover{color:var(--gold)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.kicker{display:inline-block;color:var(--gold);font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin-bottom:.9rem}
+.hero h1{font-size:clamp(1.75rem,4.4vw,3.1rem);line-height:1.12;font-weight:600;margin-bottom:1rem;letter-spacing:-.01em;overflow-wrap:break-word}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:rgba(251,248,240,.84);margin-bottom:1.6rem;max-width:38rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin-bottom:1.6rem;max-width:36rem}
+.stat{border:1px solid rgba(234,210,160,.28);border-radius:.7rem;padding:.8rem .7rem;background:rgba(255,255,255,.04)}
+.stat b{display:block;font-size:clamp(1rem,2.2vw,1.35rem);color:var(--gold);font-weight:600;line-height:1.2}
+.stat span{font-size:.72rem;color:rgba(251,248,240,.7);line-height:1.3;display:block;margin-top:.2rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-pic{position:relative;border-radius:1rem;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4);aspect-ratio:4/4.2;border:1px solid rgba(234,210,160,.3)}
+.hero-pic img{width:100%;height:100%;object-fit:cover}
+.hero-pic figcaption{position:absolute;left:.8rem;right:.8rem;bottom:.8rem;background:rgba(16,36,27,.88);border:1px solid rgba(234,210,160,.3);border-radius:.6rem;padding:.65rem .8rem;font-size:.78rem;color:var(--ivory)}
+.hero-pic figcaption b{color:var(--gold)}
+
+/* ---------- Bloques ---------- */
+.block{padding:clamp(2.8rem,6vw,5rem) 0}
+.block.sand{background:var(--sand)}
+.label{color:var(--gold-ink);font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin-bottom:.6rem}
+.block h2{font-size:clamp(1.45rem,3vw,2.1rem);line-height:1.2;font-weight:600;color:var(--forest);margin-bottom:1rem}
+.block h3{font-size:1.06rem;font-weight:600;color:var(--forest);margin:1.4rem 0 .4rem}
+.prose{max-width:46rem;min-width:0}
+.prose p{margin-bottom:1rem;color:#35302a}
+.prose ul{margin:0 0 1rem 1.1rem}
+.prose li{margin-bottom:.45rem;color:#35302a}
+.prose strong{color:var(--forest)}
+.prose a{color:var(--gold-ink);font-weight:500}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem)}
+
+/* Precio por m² */
+.m2t{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:#fff;font-size:.92rem}
+.m2t th,.m2t td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid #ece4d1}
+.m2t th{background:var(--forest);color:var(--ivory);font-weight:500;font-size:.8rem;letter-spacing:.04em}
+.m2t tr:last-child td{border-bottom:0}
+.m2t td.n{font-weight:600;color:var(--forest);white-space:nowrap}
+.m2t tr.hl td{background:#fbf3df}
+.note{font-size:.8rem;color:var(--muted);margin-top:.8rem}
+.note a{color:var(--gold-ink);font-weight:500}
+.compare{margin-top:1.4rem;padding:1.2rem 1.3rem;border-left:4px solid #c99f55;background:#fff;border-radius:0 var(--radius) var(--radius) 0;font-size:.95rem}
+.compare strong{color:var(--forest)}
+
+/* Incluye */
+.feat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem}
+.f{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:1rem;text-align:center}
+.f img{width:64px;height:64px;margin:0 auto .5rem}
+.f b{display:block;font-size:.88rem;color:var(--forest);font-weight:600}
+.f span{font-size:.76rem;color:var(--muted)}
+
+/* Distancias */
+.dist{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}
+.dist li{background:#fff;border:1px solid var(--border);border-radius:.7rem;padding:.8rem .9rem}
+.dist b{display:block;font-size:1.2rem;color:var(--forest)}
+.dist span{font-size:.8rem;color:var(--muted)}
+
+/* Pasos */
+.steps{counter-reset:s;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:1.1rem}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--forest);color:var(--gold);font-weight:600;margin-bottom:.6rem}
+.steps b{display:block;color:var(--forest);font-size:.95rem}
+.steps span{font-size:.82rem;color:var(--muted)}
+
+/* Preguntas */
+.faq details{background:#fff;border:1px solid var(--border);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq summary{cursor:pointer;list-style:none;padding:1rem 1.15rem;font-weight:600;color:var(--forest);display:flex;justify-content:space-between;gap:1rem;font-size:.95rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold-ink);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 1.15rem 1.1rem;color:#35302a;font-size:.92rem}
+
+/* CTA final */
+.final{background:var(--forest);color:var(--ivory);text-align:center;padding:clamp(3rem,7vw,5rem) 0}
+.final h2{font-size:clamp(1.5rem,3.4vw,2.3rem);font-weight:600;margin-bottom:.8rem}
+.final h2 em{font-style:normal;color:var(--gold)}
+.final p{color:rgba(251,248,240,.8);max-width:36rem;margin:0 auto 1.6rem}
+.final .cta-row{justify-content:center}
+
+/* Zonas */
+.zonas{display:flex;flex-wrap:wrap;gap:.55rem}
+.zonas a{display:inline-block;padding:.6rem 1rem;border:1px solid var(--border);border-radius:999px;background:#fff;text-decoration:none;color:var(--forest);font-size:.84rem;font-weight:500}
+.zonas a:hover,.zonas a[aria-current]{background:var(--forest);color:var(--gold);border-color:var(--forest)}
+
+/* Pie */
+.foot{background:var(--deep);color:rgba(251,248,240,.65);font-size:.8rem;padding:2rem 0}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+.foot a{color:var(--gold);text-decoration:none}
+
+/* Barra inferior tipo app (solo celular) */
+.tabbar{display:none}
+@media (max-width:860px){
+  .menu{display:none}
+  .top .wrap{min-height:60px}
+  .brand img{width:44px;height:44px}
+  .brand b{font-size:.86rem}
+  .hero-grid,.two{grid-template-columns:minmax(0,1fr)}
+  .hero-pic{aspect-ratio:16/11}
+  .feat{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dist{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cta-row .btn{flex:1 1 100%}
+  body{padding-bottom:calc(var(--tabbar) + env(safe-area-inset-bottom,0px))}
+  .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;
+    min-height:var(--tabbar);padding:.3rem .35rem calc(.3rem + env(safe-area-inset-bottom,0px));
+    background:rgba(23,47,37,.97);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-top:1px solid rgba(234,210,160,.25);box-shadow:0 -10px 30px rgba(0,0,0,.28)}
+  .tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.22rem;min-height:54px;
+    border-radius:.6rem;color:rgba(251,248,240,.74);font-size:.66rem;font-weight:500;text-decoration:none;
+    -webkit-tap-highlight-color:transparent;white-space:nowrap}
+  .tab svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .tab--gold{color:var(--gold)}
+  .tab:active{background:rgba(234,210,160,.1)}
+}
+@media (max-width:420px){
+  .brand small{display:none}
+  .stats{gap:.45rem}
+  .stat{padding:.65rem .5rem}
+  .m2t th,.m2t td{padding:.7rem .55rem;font-size:.8rem}
+  .m2t td.n{white-space:normal}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .top-wa{padding:.55rem .75rem}
+}
